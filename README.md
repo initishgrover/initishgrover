@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Nitish<br>🎓 Third-year Software Engineering student<br>💻 Passionate about building real-world apps and startups<br>🚀 Currently working on mobile apps and learning full-stack development<br>📚 Exploring JavaScript, React Native, and backend systems<br>🎯 Goal: Become a software engineer and build my own tech company<br><br>⚡ Fun fact: I enjoy turning ideas into real products<br>
+Hi, I'm Nitish<br>🎓 Fourth-year Software Engineering student<br>💻 Passionate about building real-world apps and startups<br>🚀 Currently working on mobile apps and learning full-stack development<br>📚 Exploring JavaScript, React Native, and backend systems<br>🎯 Goal: Become a software engineer and build my own tech company<br><br>⚡ Fun fact: I enjoy turning ideas into real products<br>
 
 
 ## 🌐 Socials:
